@@ -1,0 +1,84 @@
+nav{
+    background-color: black;
+    color: white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    padding: 5 px;
+}
+
+.mt-2 {
+    margin-top: 0.5rem !important;
+  }
+
+th,td{
+    padding-right: 50px;
+}
+
+.thead{
+    background-color: black;
+    color: white;
+}
+
+nav{
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    padding: 10px;
+}
+
+.aa{
+    text-decoration: none;
+    color: black;
+}
+
+.tr:hover{
+    background-color: gray;
+}
+
+body{
+    background-color: brown;
+    margin: 0px;
+}
+
+ul {
+    list-style: none;
+}
+
+.uno{
+    float: left;
+}
+
+.dos{
+    float: left;
+    margin-left: 100px;
+}
+
+.margen{
+    margin-top: 20px;
+}
+
+li{
+    cursor: pointer;
+}
+
+.cdul{
+    background-color: rgb(255, 136, 0);
+    margin-left: 15px;
+    padding-top: 5px;
+    padding-right: 5px;
+    padding-left: 5px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.margeni{
+    margin-top: 31px;
+}

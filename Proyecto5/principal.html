@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <link rel="stylesheet" type="text/css" href="Scripts/estilo.css"/>
+    <script src="Scripts/Funciones.js"></script>
+    <title>Baloncesto</title>
+
+    <audio id="audioa" src="acierto.mp3"></audio>
+    <audio id="audiof" src="fallo.mp3"></audio>
+
+    <script src="Scripts/Funciones.js"></script>
+    <script>
+        window.onload = iniciar_WEBCAM;
+    </script>
+
+<body>
+        <button id="botonuno" style="position: absolute;top: 410px;left: 150px">LANZAR 1P</button>
+        <button id="botondos" style="position: absolute;top: 410px;left: 550px">LANZAR 2P</button>
+        <button id="botonjuegouno" style="position: absolute;top: 520px;left: 150px" onclick="juegouno();">JUGAR 1P</button>
+        <button id="botonjuegodos" style="position: absolute;top: 520px;left: 550px" onclick="juegodos();">JUGAR 2P</button>
+        <img id="img1" width="750" height="400" src="./Fondo.png">
+        <img id="img2" width="40" height="40" src="./Balonuno.png">
+        <img id="img3" width="40" height="40" src="./Balondos.png">
+        <img id="img4" width="50" height="30" src="./lineauno.png">
+        <img id="img5" width="50" height="30" src="./lineados.png">
+        <img id="img6" width="350" height="44" src="./Barrauno.jpg">
+        <img id="img7" width="350" height="44" src="./Barrados.jpg">  
+        <label id="textuno" style="position: absolute;">Marcador Jugador 1:</label>
+        <input type="number" value="0" id="marc1" style="position: absolute;">
+        <label id="textdos" style="position: absolute;">Marcador Jugador 2:</label>
+        <input type="number" value=0 id="marc2" style="position: absolute;">
+        <center>
+        <div>
+            <video id="video" playsinline autoplay></video>
+            </div>
+            <canvas id="canvas" width="170" height="120" style="position: absolute;"></canvas>
+        </center>
+</body>
+
+</html>

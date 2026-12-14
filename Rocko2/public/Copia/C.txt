@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Rocko</title>
+
+    <link rel="stylesheet" href="themes/light/light.css" type="text/css" media="screen" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <link rel="stylesheet" href="css/nivo-slider.css" type="text/css" media="screen" />
+
+  </head>
+  <!--Import Google Icon Font-->
+
+  <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <link rel="stylesheet" href="css/RR.css" type="text/css" media="screen, projection">
+  <body>
+    <div class="contenido">
+      <header>
+        <nav class="fijo">
+          <div class="nav-wrapper black headerr">
+            <div class="right">
+              <a href="#" data-target="mobile-demo" class="sidenav-trigger dropdown-trigger"><i class="material-icons">menu</i></a>
+            </div>
+            <a href="#"><input type="image" src="imagen/logoEncerrado.png" alt="ShareUrCode" class="logor"/></a>
+            <ul class="right hide-on-med-and-down">
+              <li class="hov"><a href="sass.html" class="white-text">Descargas</a></li>
+              <li class="hov"><a href="badges.html" class="white-text">Soporte</a></li>
+              <li class="hov"><a href="collapsible.html" class="white-text">Valoraciones</a></li>
+            </ul>
+          </div>
+          <ul class="dropdown-content black" id="mobile-demo">
+            <h><a href="sass.html" class="white-text hov">Descargas</a></h>
+            <h><a href="badges.html" class="white-text hov">Soporte</a></h>
+            <h><a href="collapsible.html" class="white-text hov">Valoraciones</a></h>
+          </ul>
+        </nav>
+      </header>
+
+
+      <div class="redes_s">
+            <input type="image" class="ba1" name="face" value="b1" src="https://facebookbrand.com/wp-content/uploads/2019/04/f_logo_RGB-Hex-Blue_512.png?w=512&h=512">
+            <input type="image" class="ba1" name="twi" value="b1" src="https://www.survivallilly.at/wp-content/uploads/2018/10/Twitter-icon.png">
+            <input type="image" class="ba1" name="yute" value="b1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/1280px-YouTube_full-color_icon_%282017%29.svg.png">
+            <input type="image" class="ba1" name="inst" value="b1" src="https://www.freepngimg.com/thumb/logo/62372-computer-neon-instagram-icons-hd-image-free-png.png">
+            <input type="image" class="ba1" name="pintst" value="b1" src="https://cdn.icon-icons.com/icons2/2119/PNG/512/social_pinterest_icon_131227.png">
+            <input type="image" class="ba1" name="gogl" value="b1" src="https://cdn.iconscout.com/icon/free/png-512/google-272-434730.png">
+      </div>
+
+        <div class="slider-wrapper cc theme-light">
+          <div id="slider" class="nivoSlider" style="text-align: center">
+            <img src="imagen/imagen1.jpg" title="#PI">
+            <img src="imagen/imagen2.jpg" title="#SI">
+            <img src="imagen/imagen3.jpg" title="#TI">
+            <img src="imagen/imagen5.jpg" title="#CI">
+          </div>
+          <div id="PI" style="display: none" class="Central">
+            <p class="center">Eslogan</p>
+          </div>
+        </div>
+
+<!--fiber_manual_record, arrow_right-->
+      <div class="divider section black"></div>
+
+      <div class="Fondo">
+        <div class="row">
+           <div class="col s12 m12"></div>
+           <div class="col s12 m5 offset-m1 l4">
+             <div class="card co">
+               <div class="card-image waves-effect waves-block waves-light">
+                 <img class="activator" src="imagen/imagen7.jpg">
+                 <span class="card-title activator">Aplicación</span>
+               </div>
+               <div class="card-action">
+                 <a href="#">Componentes</a>
+               </div>
+               <div class="card-reveal black">
+                 <span class="card-title white-text">Card Title<i class="material-icons right">close</i></span>
+                 <p class="white-text">Here is some more information about this product that is only revealed once clicked on.</p>
+               </div>
+             </div>
+           </div>
+           <div class="col s12 m5 l4">
+             <div class="card co">
+               <div class="card-image waves-effect waves-block waves-light">
+                 <img class="activator" src="imagen/imagen7.jpg">
+                 <span class="card-title activator">Interfaz</span>
+               </div>
+               <div class="card-action">
+                 <a href="#">Componentes</a>
+               </div>
+               <div class="card-reveal black">
+                 <span class="card-title white-text">Card Title<i class="material-icons right">close</i></span>
+                 <p class="white-text">Here is some more information about this product that is only revealed once clicked on.</p>
+               </div>
+             </div>
+           </div>
+
+             <div class="col s12 m6 offset-m3 l4">
+               <div class="card co">
+                 <div class="card-image waves-effect waves-block waves-light">
+                   <img class="activator" src="imagen/imagen7.jpg">
+                   <span class="card-title activator">Ambas</span>
+                 </div>
+                 <div class="card-action">
+                   <a href="#">Componentes</a>
+                 </div>
+                 <div class="card-reveal black">
+                   <span class="card-title white-text">Card Title<i class="material-icons right">close</i></span>
+                   <p class="white-text">Here is some more information about this product that is only revealed once clicked on.</p>
+                 </div>
+               </div>
+             </div>
+             <div class="col s12 m3"></div>
+           </div>
+         </div>
+
+
+
+      <div class="im3">
+        <div class="row">
+           <div class="col s1 m2 l2"></div>
+           <div class="col s10 m4 l4">
+             <div class="card co">
+               <div class="card-image waves-effect waves-block waves-light">
+                 <img class="activator" src="imagen/prueba.gif">
+                 <span class="card-title activator">App de música</span>
+               </div>
+               <div class="card-action">
+                 <a href="#">Componentes</a>
+               </div>
+               <div class="card-reveal black">
+                 <span class="card-title white-text">Card Title<i class="material-icons right">close</i></span>
+                 <p class="white-text">Here is some more information about this product that is only revealed once clicked on.</p>
+               </div>
+             </div>
+           </div>
+
+           <div class="col s10 offset-s1 m4 l4 left">
+             <div class="card co">
+               <div class="card-image waves-effect waves-block waves-light">
+                 <img class="activator" src="imagen/prueba.gif">
+                 <span class="card-title activator">App de costos</span>
+               </div>
+               <div class="card-action">
+                 <a href="#">Componentes</a>
+               </div>
+               <div class="card-reveal black">
+                 <span class="card-title white-text">Card Title<i class="material-icons right">close</i></span>
+                 <p class="white-text">Here is some more information about this product that is only revealed once clicked on.</p>
+               </div>
+             </div>
+           </div>
+         </div>
+      </div>
+
+   <footer>
+     <div class="contf">
+       <div class="row">
+         <div class="col s6 m4 l4 center">
+           <h3></h3>
+           <span><b><h7 class="white-text">Acerca de Rocko</h7></b></span>
+         </div>
+         <div class="col s6 m4 l4 center">
+           <h3></h3>
+           <span><b><h7 class="white-text">Soporte</h7></b></span>
+         </div>
+         <div class="col s6 m4 l4 center">
+           <h3></h3>
+           <span><b><h7 class="white-text">Compañia</h7></b></span>
+         </div>
+         <div class="col s6 m3 l3 center segui">
+           <h3></h3>
+           <span><b><h7 class="white-text">Siguenos</h7></b></span>
+           <ul>
+             <li><a href="">Facebook</a></li>
+             <li><a href="">Youtube</a></li>
+             <li><a href="">Instagram</a></li>
+             <li><a href="">Twitter</a></li>
+           </ul>
+         </div>
+       </div>
+     </div>
+   </footer>
+</div>
+
+    <!-- Compiled and minified JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js" type="text/javascript"></script>
+  <script src="Js/jquery.nivo.slider.js" type="text/javascript"></script>
+  <script type="text/javascript" type="text/javascript">
+    $(window).load(function(){
+    $('#slider').nivoSlider();
+    });
+    document.addEventListener('DOMContentLoaded', function() {
+      M.AutoInit();
+    });
+  </script>
+
+  </body>
+</html>
+
+
+
+
+
+RR.css
+
+body{
+  background: grey;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes rebote-animacion {
+  0%{
+    margin-top: 150%;
+  }
+  60%{
+    margin-top: -10%;
+  }
+  100%{
+    margin-top: 0%;
+  }
+}
+
+header{
+  animation-name: rebote-animacion;
+  animation-duration: 3s;
+  -webkit-animation-delay: 0s;
+  -moz-animation-delay: 0s;
+  -o-animation-delay: 0s;
+  animation-delay: 0s;
+  z-index: 2;
+  overflow: hidden;
+
+}
+.redes_s input {
+  /*transform: none;
+  transition: transform 1s;*/
+  width: 50px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  -webkit-transform: all 1s ease-out;
+  -moz-transform: all 1s ease;
+  -ms-transform: all 1s ease;
+  background-color: rgba(255, 87, 34, 0.4);
+  border-radius: 5px;
+}
+
+.redes_s input:hover{
+  /*transform: translate(5px, 0px);*/
+  -webkit-transform: rotate(10deg);
+  -moz-transform: rotate(10deg);
+  -ms-transform: rotate(10deg);
+  transform: rotate(10deg);
+}
+.headerr{
+margin: 0px;
+}
+.logor{
+  width: 60px;
+}
+
+.cc .Central p{
+	font-family: Lato;
+	position: absolute;
+	top: 50%;
+	text-align: center;
+	width: 100%;
+	font-size: 45px;
+	color: #fff;
+	font-weight: bold;
+}
+
+
+.co{
+ background-color: rgba(71, 75, 78, 0.8);
+ z-index: 0;
+}
+.cc {
+overflow: hidden;
+z-index: 1;
+padding-top: 65px;
+}
+
+.redes_s{
+
+  vertical-align: middle;
+  width: 50px;
+  margin-top: 150px;
+  position: fixed;
+  z-index: 9;
+
+}
+.hov:hover{
+  background: #808080;
+
+}
+.fijo{
+  position: fixed;
+  margin: 0px;
+  z-index: 10;
+}
+
+
+.contenido{
+  width: 100%;
+  height: 100%;
+  background-color: rgba(20, 20, 20, 0.5);
+}
+
+.Fondo{
+  background: rgba(10, 10, 10, 0.8);
+  overflow: hidden;
+}
+
+.im3{
+  background: orange;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  overflow: hidden;
+}
+
+footer{
+  background-color: black;
+  margin: 0;
+  padding-top: 1%;
+  overflow: hidden;
+}
+
+footer a {
+  color: grey;
+}
+footer a:hover {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .redes_s{
+    display: none;
+  }
+}
+
+@media (min-width: 601px) {
+  .segui{
+    display: none;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 992px){
+  .redes_s{
+    width: 35px;
+  }
+  .redes_s input{
+    width: 35px;
+  }
+}
+
+@media (min-width: 992px){
+  .cc{
+
+  }
+}
+
+
+
+
+
+
+
+Nivo,css
+
+ * jQuery Nivo Slider v3.2
+ * http://nivo.dev7studios.com
+ *
+ * Copyright 2012, Dev7studios
+ * Free to use and abuse under the MIT license.
+ * http://www.opensource.org/licenses/mit-license.php
+ */
+
+/* The Nivo Slider styles */
+.nivoSlider {
+	position:relative;
+	width:100%;
+	height:auto;
+}
+.nivoSlider img {
+	position:absolute;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+	background-attachment: scroll;
+	top:0px;
+	left:0px;
+	max-width: none;
+	max-height: 450px;
+}
+
+.nivo-main-image {
+	display: block !important;
+	position: relative !important;
+	width: 100% !important;
+}
+
+/* If an image is wrapped in a link */
+.nivoSlider a.nivo-imageLink {
+	position:absolute;
+	top:0px;
+	left:0px;
+	width:100%;
+	height:100%;
+	border:0;
+	padding:0;
+	margin:0;
+	z-index:6;
+	display:none;
+	background:white;
+	filter:alpha(opacity=0);
+	opacity:0;
+}
+/* The slices and boxes in the Slider */
+.nivo-slice {
+	display:block;
+	position:absolute;
+	z-index:5;
+	height:100%;
+	top:0;
+}
+.nivo-box {
+	display:block;
+	position:absolute;
+	z-index:5;
+	overflow:hidden;
+}
+.nivo-box img { display:block; }
+
+/* Caption styles */
+.nivo-caption {
+	position:absolute;
+	left:0px;
+	bottom:0px;
+	background:#000;
+	color:#fff;
+	width:100%;
+	z-index:8;
+	padding: 5px 100px;
+	opacity: 0.8;
+	overflow: hidden;
+	display: none;
+	-moz-opacity: 0.8;
+	filter:alpha(opacity=8);
+	-webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
+	-moz-box-sizing: border-box;    /* Firefox, other Gecko */
+	box-sizing: border-box;         /* Opera/IE 8+ */
+}
+.nivo-caption p {
+	padding:5px;
+	margin:0;
+}
+.nivo-caption a {
+	display:inline !important;
+}
+.nivo-html-caption {
+    display:none;
+}
+/* Direction nav styles (e.g. Next & Prev) */
+.nivo-directionNav a {
+	position:absolute;
+	top:45%;
+	z-index:9;
+	cursor:pointer;
+}
+.nivo-prevNav {
+	left:0px;
+}
+.nivo-nextNav {
+	right:0px;
+}
+/* Control nav styles (e.g. 1,2,3...) */
+.nivo-controlNav {
+	text-align:center;
+	padding: 15px 0;
+	right: 0px;
+}
+.nivo-controlNav a {
+	cursor:pointer;
+}
+.nivo-controlNav a.active {
+	font-weight:bold;
+}

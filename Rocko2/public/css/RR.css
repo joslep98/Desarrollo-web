@@ -1,0 +1,728 @@
+body{
+  background: #111111;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+
+
+header{
+  animation-name: rebote-animacion;
+  animation-duration: 3s;
+  -webkit-animation-delay: 0s;
+  -moz-animation-delay: 0s;
+  -o-animation-delay: 0s;
+  animation-delay: 0s;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.noselc{
+  user-select: none;
+}
+
+.redes_s input {
+  /*transform: none;
+  transition: transform 1s;*/
+  width: 45px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  -webkit-transform: all 1s ease-out;
+  -moz-transform: all 1s ease;
+  -ms-transform: all 1s ease;
+  background-color: rgba(43, 43, 43, 0.4);
+  border-radius: 5px;
+}
+
+.redes_s input:hover{
+  /*transform: translate(5px, 0px);*/
+  -webkit-transform: rotate(10deg);
+  -moz-transform: rotate(10deg);
+  -ms-transform: rotate(10deg);
+  transform: rotate(10deg);
+}
+.headerr{
+margin: 0px;
+}
+.logor{
+  width: 80px;
+  margin-left: 55px;
+  margin-top: 10px;
+}
+
+img.entrar{
+  margin-top: 10%;
+  vertical-align: middle;
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 10px;
+  /* Ojo vertical-align: text-middle no existe*/
+}
+
+img.entrar:hover{
+  -webkit-transform: rotate(3deg);
+  -moz-transform: rotate(3deg);
+  -ms-transform: rotate(3deg);
+  transform: rotate(3deg);
+}
+
+
+.entrar2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.center{
+  padding-bottom: 150px;
+}
+
+
+.co{
+ background-color: rgba(71, 75, 78, 0.8);
+ z-index: 0;
+ border-radius: 10px;
+}
+
+
+.cc {
+overflow: hidden;
+z-index: 1;
+padding-top: 65px;
+}
+
+.redes_s{
+
+  vertical-align: middle;
+  width: 50px;
+  margin-top: 150px;
+  position: fixed;
+  z-index: 9;
+
+}
+.hov:hover{
+  background: #808080;
+
+}
+.fijo{
+  position: fixed;
+  margin: 0px;
+  z-index: 10;
+}
+
+
+.contenido{
+  width: 100%;
+  height: 100%;
+  /*background-color: rgba(20, 20, 20, 0.5);*/
+}
+
+.Fondo{
+  background: rgba(10, 10, 10, 0.8);
+  overflow: hidden;
+}
+
+
+footer{
+  background-color: black;
+  margin: 0;
+  padding-top: 1%;
+  overflow: hidden;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  position:fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.section1{
+  height: 80px;
+
+}
+
+.section2{
+  height: 80px;
+  background: #111111;
+}
+
+footer a {
+  color: grey;
+}
+footer a:hover {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .logor{
+    width: 80px;
+    margin-left: 30px;
+    margin-top: 10px;
+  }
+
+  .section3{
+    padding-top: 10px;
+  }
+
+  .mm1{
+    display: none;
+  }
+
+  #c1 {
+    background-color: #444444;
+    color: #444444;
+    padding-top: 5px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    margin-bottom: 20px;
+  }
+
+  #c2 {
+    background-color: #444444;
+    color: #444444;
+    padding-top: 5px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    margin-bottom: 20px;
+  }
+
+  /*Redes flotantes*/
+}
+
+.btn-floating{
+  background-color: #FE0BAD;
+}
+
+.btn-floating:hover{
+  background-color: #9F016A;
+}
+
+#face{
+  background-image: url("../imagen/facebook.png");
+  background-size: 50%;
+  background-position: center;
+  background-color: rgba(192,25,255, 0.4);
+  background-repeat: no-repeat;
+}
+
+#insta{
+  background-image: url("../imagen/instagram.png");
+  background-size: 50%;
+  background-position: center;
+  background-color: rgba(192,25,255, 0.4);
+  background-repeat: no-repeat;
+}
+
+#whatsapp{
+  background-image: url("../imagen/whatsapp.png");
+  background-size: 50%;
+  background-position: center;
+  background-color: rgba(192,25,255, 0.4);
+  background-repeat: no-repeat;
+}
+
+#youtu{
+  background-image: url("../imagen/youtube.png");
+  background-size: 50%;
+  background-position: center;
+  background-color: rgba(192,25,255, 0.4);
+  background-repeat: no-repeat;
+}
+
+#tiktok{
+  background-image: url("../imagen/tik-tok-blanco.png");
+  background-size: 50%;
+  background-position: center;
+  background-color: rgba(192,25,255, 0.4);
+  background-repeat: no-repeat;
+}
+
+@media (min-width: 601px) {
+  .segui{
+    display: none;
+  }
+
+  .mm2{
+    display: none;
+  }
+
+}
+
+@media (min-width: 600px) and (max-width: 991px){
+  .redes_s{
+    width: 45px;
+  }
+  .redes_s input{
+    width: 40px;
+  }
+  .logor{
+    width: 70px;
+    margin-left: 55px;
+    margin-top: 15px;
+  }
+
+  #mt{
+    overflow-y: scroll;
+    height: 345px;
+  }
+
+  .SDA::-webkit-scrollbar {
+    width: 8px;
+  }
+  .SDA::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+  }
+  .SDA::-webkit-scrollbar-thumb {
+    background-color: #dfdfdf;
+    border-radius: 10px;
+  }
+
+
+  #ccolb{
+    overflow-y: scroll;
+    height: 260px;
+  }
+
+  #ccolb::-webkit-scrollbar {
+    width: 8px;
+  }
+  #ccolb::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+  }
+  #ccolb::-webkit-scrollbar-thumb {
+    background-color: #dfdfdf;
+    border-radius: 10px;
+  }
+
+}
+
+/* Css de download*/
+
+.im3{
+  margin-top: 80px;
+}
+
+
+#download-overbanner button {
+    margin: 15px;
+}
+ button {
+    font-size: 1.1em;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 5px !important;
+}
+
+
+.button-red-solid {
+    border: 1px solid #f33535;
+    border-radius: 8px;
+    background: #6F00C1;
+    color: #fff;
+}
+
+.button-red-solid:hover {
+    border: 1px solid #f33535;
+    border-radius: 8px;
+    background: #FF22AE;
+    color: #fff;
+    cursor: pointer;
+}
+
+.button-gray {
+    background: transparent;
+    border: 1px solid #cccccc;
+    color: #cccccc;
+    border-radius: 8px;
+}
+
+.button-gray:hover {
+    background: transparent;
+    border: 1px solid #cccccc;
+    color: #000000;
+    background: #dddddd;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#c1 {
+  background-color: #444444;
+  color: #444444;
+  padding-top: 5px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+#c2 {
+  background-color: #444444;
+  color: #444444;
+  padding-top: 5px;
+  border-bottom-right-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+
+/* CSS de Support*/
+
+.row #ccol{
+  background: #333333;
+  border: 4px solid #111111;
+  border-radius: 10px;
+
+}
+
+.row #ccol1{
+  background: #333333;
+  border: 4px solid #111111;
+  border-radius: 10px;
+}
+
+.ccdi li iframe{
+  background-size: cover;
+
+}
+
+.pt{
+ margin: 6px;
+ width: 100%;
+ height: 300px;
+}
+
+.Vid{
+
+  height: 100%;
+  width: 100%;
+}
+
+.espacio{
+  padding-bottom: 10px;
+}
+
+
+.tdpdf{
+  width: 40px ;
+}
+
+@media (min-width: 600px) and (max-width: 992px){
+  .pt{
+   margin: 6px;
+   width: 100%;
+   height: 200px;
+  }
+
+  .tdpdf{
+    width: 40px;
+  }
+}
+
+/* Pay */
+div .c1{
+  height: 25px;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+
+div .c2{
+  height: 25px;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+
+.sc{
+  height: 40px;
+}
+.gg{
+  height: 100px;
+}
+
+.bb{
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+#Scroll {
+  overflow-y: scroll;
+  height: 252px;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  #Scroll {
+    overflow-y: scroll;
+    height: 261px;
+  }
+
+  #ccolb{
+    overflow-y: scroll;
+    height: 360px;
+  }
+
+  #ccolb::-webkit-scrollbar {
+    width: 8px;
+  }
+  #ccolb::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+  }
+  #ccolb::-webkit-scrollbar-thumb {
+    background-color: #dfdfdf;
+    border-radius: 10px;
+  }
+
+  #mt{
+    height: 345px;
+    overflow-y: scroll;
+  }
+
+  .SDA::-webkit-scrollbar {
+    width: 8px;
+  }
+  .SDA::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+  }
+  .SDA::-webkit-scrollbar-thumb {
+    background-color: #dfdfdf;
+    border-radius: 10px;
+  }
+}
+
+body::-webkit-scrollbar {
+  width: 8px;
+}
+body::-webkit-scrollbar-track {
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+}
+body::-webkit-scrollbar-thumb {
+  background-color: #dfdfdf;
+  border-radius: 10px;
+}
+
+@media (min-width: 1200px) {
+
+  #Scroll {
+    overflow-y: scroll;
+    height: 270px;
+  }
+
+  #mt{
+    overflow-y: scroll;
+    height: 348px;
+  }
+
+  #ccolb{
+    overflow-y: scroll;
+    height: 360px;
+  }
+
+  #ccolb::-webkit-scrollbar {
+    width: 8px;
+  }
+  #ccolb::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+  }
+  #ccolb::-webkit-scrollbar-thumb {
+    background-color: #dfdfdf;
+    border-radius: 10px;
+  }
+
+  .SDA::-webkit-scrollbar {
+    width: 8px;
+  }
+  .SDA::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+  }
+  .SDA::-webkit-scrollbar-thumb {
+    background-color: #dfdfdf;
+    border-radius: 10px;
+  }
+}
+
+/*Login*/
+
+#name{
+  height: 30px;
+  border-radius: 10px;
+}
+
+#usu{
+  height: 30px;
+  border-radius: 10px;
+}
+
+#pass{
+  height: 30px;
+  border-radius: 10px;
+}
+
+#blogin {
+  background: red;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#bloginlic {
+  background: #6F00C1;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.btn-primary{
+  background-color: #FE0BAD;
+}
+
+#blogincc {
+  background: #6F00C1;
+  border-radius: 7px;
+  margin-top: 10px;
+}
+
+.ar{
+  border: 2px solid #C100B5;
+  background: #C100B5;
+  border-radius: 7px;
+}
+
+.lic{
+  border: 2px solid #C100B5;
+}
+
+.lis{
+  background: #C10055;
+  cursor: pointer;
+  user-select: none;
+  outline: none;
+}
+
+.lis:focus{
+  background: #C10055;
+}
+
+.button:focus{
+  background: inherit;
+}
+
+.button:focus:hover{
+  background: #ffffff;
+}
+
+.pading{
+  padding-bottom: 60px;
+}
+
+#pad{
+  padding-bottom: 40px;
+}
+
+.part{
+  height: 60px;
+}
+
+#contras{
+  height: 30px;
+  border-radius: 10px;
+}
+
+#restablecer{
+  background-color: #6F00C1;
+  border-radius: 7px;
+  height: 35px;
+}
+
+#restablecer:hover {
+    background: transparent;
+    background: #FF22AE;
+    color: #fff;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/*CC*/
+
+#namec{
+  height: 30px;
+  border-radius: 10px;
+}
+
+#emailc{
+  height: 30px;
+  border-radius: 10px;
+}
+
+#passc{
+  height: 30px;
+  border-radius: 10px;
+}
+
+#passcc{
+  height: 30px;
+  border-radius: 10px;
+}
+/*Logout*/
+
+/*Cambio-de-contraseña*/
+
+#contran{
+  height: 30px;
+  border-radius: 10px
+}
+
+#ccontran{
+  height: 30px;
+  border-radius: 10px
+}
+
+#verifemail{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.pt{
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.botonc {
+  background: #6F00C1;
+  border-radius: 5px;
+  margin-top: 85px;
+}
+
+.g-recaptcha{
+  margin-top: 50px;
+}
+
+#cajacookies {
+  box-shadow: 0px 0px 5px 5px #808080;
+  background-color: black;
+  color: white;
+  margin-bottom: 0px;
+  position: fixed;
+  bottom: 50%;
+  width: 50%;
+  z-index: 10;
+  left: 25%;
+  border-radius: 5px;
+}
+
+#cajacookies button {
+  color: black;
+  cursor: pointer;
+}
+
+#margenr{
+  margin-top: 85px;
+}

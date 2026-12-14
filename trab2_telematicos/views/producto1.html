@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE-edge">
+        <meta name="viewport" content="widt=device-width, intial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="../css/main.css">
+        <title>Series X</title>
+    </head>
+
+    <header>
+        <nav>
+            <a href="../index.html" class="navb">Consolas de videojuegos</a>
+        </nav>    
+    </header>
+
+    <style>
+        #margen2{
+    padding-top: 150px;
+    }
+    </style>
+
+    <body>
+
+<div class="thumb-container uno">
+    <ul class="cdul">
+            <li class="product-image thumb-image" onclick="ima3()">
+    <img src="../public/imagenes/xboxx_1.jpg"  height="80px" width="77px">
+        </li>
+            <li class="product-image thumb-image" onclick="ima2()">
+    <img src="../public/imagenes/xboxx_2.jpg"  height="85px" width="77px">
+        </li>
+            <li class="product-image thumb-image" onclick="ima()">
+        <img src="../public/imagenes/xboxx_3.jpg" height="80px" class="left" width="77px">
+        </li>
+        </ul>
+  </div>
+
+  <div class="dos"><img src="../public/imagenes/xboxx_1.jpg" id="imagenr"></div>
+
+  <center><h1>Microsoft Xbox Series X 1TB Standard color negro</h1><br>
+    <ul>
+        <li>Incluye control.</li>
+        <li>Resolución de 2560px x 1440px.</li>
+        <li>Memoria RAM de 16GB.</li>
+        <li>Cuenta con: 1 cable hdmi, 1 cable de alimentación ca.</li>
+
+        <b><h3>Precio: 3000000 COP</h3></b>
+
+        <h4>Cantidades a comprar (disponibles 4 unidades):</h4>
+        <select id="cantidad"> 
+            <option value="1">1 unidad</option> 
+            <option value="2">2 unidades</option> 
+            <option value="3">3 unidades</option> 
+            <option value="4">4 unidades</option> 
+            <option value="5">5 unidades</option> 
+        </select>
+        <button onclick="alerta()">Comprar</button>
+    </ul>
+
+  </center>
+
+  <center id="margen2">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/0tUqIHwHDEc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </center>
+
+  <center>
+    <b><h1>Compartir</h1></b>
+    <a class="social-button" href="http://www.facebook.com/sharer.php?u=https://trabajo2telem.herokuapp.com/views/producto1.html&t=Series X">
+        <img src="../public/imagenes/facebook.png" alt="" width="50px" height="42px">
+    </a>
+    <a class="social-button" href="https://twitter.com/share?u=https://trabajo2telem.herokuapp.com/views/producto1.html&t=Series X">
+        <img src="../public/imagenes/twitter.png" alt="" width="50px" height="50px">
+    </a>
+    <a href="https://api.whatsapp.com/send?text=Series X desde https://trabajo2telem.herokuapp.com/views/producto1.html">
+        <img src="../public/imagenes/whatsapp.png" alt="" width="50px" height="50px">    
+    </a>
+  </center>
+
+</body>
+
+<script>
+    function ima(){
+        var imagen = '../public/imagenes/xboxx_3.jpg'
+
+        document.getElementById("imagenr").src=imagen;
+    }
+
+    function ima2(){
+        var imagen = '../public/imagenes/xboxx_2.jpg'
+
+        document.getElementById("imagenr").src=imagen;
+    }
+
+    function ima3(){
+        var imagen = '../public/imagenes/xboxx_1.jpg'
+
+        document.getElementById("imagenr").src=imagen;
+    }
+
+    function alerta(){
+        var select = document.getElementById("cantidad");
+        var value = select.options[select.selectedIndex].value;
+
+        if (value<=4){
+            alert("La compra tiene un costo de: "+value*3000000+" COP")
+        }
+        else{
+            alert("No hay suficientes consolas en el inventario para cumplir esta solicitud")
+        }
+    }
+</script>
+</html>

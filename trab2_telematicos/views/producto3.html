@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE-edge">
+        <meta name="viewport" content="widt=device-width, intial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="../css/main.css">
+        <title>Xbox One</title>
+    </head>
+
+    <header>
+        <nav>
+            <a href="../index.html" class="navb">Consolas de videojuegos</a>
+        </nav>    
+    </header>
+
+    <style>
+        #margen2{
+    padding-top: 150px;
+    }
+    </style>
+
+    <body>
+
+        <div class="margen"></div>
+
+<div class="thumb-container uno">
+    <ul class="cdul">
+            <li class="product-image thumb-image" onclick="ima3()">
+    <img src="../public/imagenes/xbox1.jpg"  height="80px" width="77px">
+        </li>
+            <li class="product-image thumb-image" onclick="ima2()">
+    <img src="../public/imagenes/xbox2.jpg"  height="85px" width="77px">
+        </li>
+            <li class="product-image thumb-image" onclick="ima()">
+        <img src="../public/imagenes/xbox3.jpg" height="80px" class="left" width="77px">
+        </li>
+        </ul>
+  </div>
+
+  <div class="dos"><img src="../public/imagenes/xbox1.jpg" id="imagenr" class="margeni"></div>
+
+  <center><h1>Microsoft Xbox One S 500gb Standard</h1><br>
+    <ul>
+        <li>Incluye control.</li>
+        <li>Resolución de 2560px x 1440px.</li>
+        <li>Memoria RAM de 8GB.</li>
+        <li>Cuenta con: 1 cable hdmi, 1 cable de alimentación ca.</li>
+
+        <b><h3>Precio: 1180000 COP</h3></b>
+
+        <h4>Cantidades a comprar (disponibles 4 unidades):</h4>
+        <select id="cantidad"> 
+            <option value="1">1 unidad</option> 
+            <option value="2">2 unidades</option> 
+            <option value="3">3 unidades</option> 
+            <option value="4">4 unidades</option> 
+            <option value="5">5 unidades</option> 
+        </select>
+        <button onclick="alerta()">Comprar</button>
+    </ul>
+
+  </center>
+</div>
+
+
+  <center id="margen2">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nDk390W3gqY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </center>
+
+  <center>
+    <b><h1>Compartir</h1></b>
+    <a class="social-button" href="http://www.facebook.com/sharer.php?u=https://trabajo2telem.herokuapp.com/views/producto3.html&t=Xbox One">
+        <img src="../public/imagenes/facebook.png" alt="" width="50px" height="42px">
+    </a>
+    <a class="social-button" href="https://twitter.com/share?u=https://trabajo2telem.herokuapp.com/views/producto3.html&t=Xbox One">
+        <img src="../public/imagenes/twitter.png" alt="" width="50px" height="50px">
+    </a>
+    <a href="https://api.whatsapp.com/send?text=Aprendiendo a compartir desde https://parzibyte.me/blog">
+        <img src="../public/imagenes/whatsapp.png" alt="" width="50px" height="50px">    
+    </a>
+  </center>
+
+</body>
+
+<script>
+    function ima(){
+        var imagen = '../public/imagenes/xbox3.jpg'
+
+        document.getElementById("imagenr").src=imagen;
+    }
+
+    function ima2(){
+        var imagen = '../public/imagenes/xbox2.jpg'
+
+        document.getElementById("imagenr").src=imagen;
+    }
+
+    function ima3(){
+        var imagen = '../public/imagenes/xbox1.jpg'
+
+        document.getElementById("imagenr").src=imagen;
+    }
+
+
+    function alerta(){
+        var select = document.getElementById("cantidad");
+        var value = select.options[select.selectedIndex].value;
+
+        if (value<=4){
+            alert("La compra tiene un costo de: "+value*1180000+" COP")
+        }
+        else{
+            alert("No hay suficientes consolas en el inventario para cumplir esta solicitud")
+        }
+    }
+</script>
+</html>

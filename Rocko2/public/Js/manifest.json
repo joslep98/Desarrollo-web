@@ -1,0 +1,10 @@
+{
+  "manifest_version": 2,
+  "name": "Firebase & Firefox test case",
+  "homepage_url": "https://github.com/adimit/test-firebase",
+  "description": "This sample shows how to authorize Firebase in a 'firefox' extension using a Google account.",
+  "version": "0.1",
+  "permissions": [
+    "identity"
+  ]
+}

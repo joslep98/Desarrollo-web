@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Rocko</title>
+  </head>
+  <!--Import Google Icon Font-->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <link rel="stylesheet" href="css/RR.css" type="text/css" media="screen, projection">
+  <body>
+    <div class="row" id="botones">
+      <div class="col s1 m1 g1 black" id="headerr">
+        <!--<img src="http://www.brandemia.org/sites/default/files/inline/images/logo_youtube_despues.jpg" alt="" class="responsive-img">-->
+        <input type="image" src="imagen/logopro.png" alt="ShareUrCode" class="logor"/>
+      </div>
+      <div class="col s9"></div>
+      <div class="col s2 black">
+        <nav id="barra">
+          <div class="action-btn">
+            <a class="btn-floating btn-large black"><i class="material-icons">menu</i></a>
+            <ul>
+              <li><a class="btn-floating" href="#">Descargas</a></li>
+              <li><a class="btn-floating" href="#">Soporte</a></li>
+              <li><a class="btn-floating" href="#">Valoraciones</a></li>
+            </ul>
+          </div>
+
+        </nav>
+      </div>
+    </div>
+
+    <div class="row" >
+      <div class="col s12 m1 g1">
+        <div class="row">
+          <div class="col s1 m1 g1"></div>
+          <div class="col s10 m1 g1" >
+            <input type="image" class="ba" name="face" value="b1" src="https://facebookbrand.com/wp-content/uploads/2019/04/f_logo_RGB-Hex-Blue_512.png?w=512&h=512">
+            <input type="image" class="ba1" name="twi" value="b1" src="https://www.survivallilly.at/wp-content/uploads/2018/10/Twitter-icon.png">
+            <input type="image" class="ba1" name="yute" value="b1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/1280px-YouTube_full-color_icon_%282017%29.svg.png">
+            <input type="image" class="ba1" name="inst" value="b1" src="https://www.freepngimg.com/thumb/logo/62372-computer-neon-instagram-icons-hd-image-free-png.png">
+            <input type="image" class="ba1" name="pintst" value="b1" src="https://cdn.icon-icons.com/icons2/2119/PNG/512/social_pinterest_icon_131227.png">
+            <input type="image" class="ba1" name="gogl" value="b1" src="https://cdn.iconscout.com/icon/free/png-512/google-272-434730.png">
+          </div>
+          <div class="col s1 m1 g1"></div>
+        </div>
+      </div>
+    </div>
+    <nav>
+  <div class="nav-wrapper">
+    <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+    <ul class="right hide-on-med-and-down">
+      <li><a href="sass.html">Sass</a></li>
+      <li><a href="badges.html">Components</a></li>
+      <li><a href="collapsible.html">Javascript</a></li>
+    </ul>
+  </div>
+</nav>
+
+<ul class="sidenav" id="mobile-demo">
+  <li><a href="sass.html">Sass</a></li>
+  <li><a href="badges.html">Components</a></li>
+  <li><a href="collapsible.html">Javascript</a></li>
+</ul>
+
+
+    <!-- Compiled and minified JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script type="text/javascript">
+  document.addEventListener('DOMContentLoaded', function() {
+  var elems = document.querySelectorAll('.action-btn');
+  var elems1 = document.querySelectorAll('.sidenav');
+  var instances = M.FloatingActionButton.init(elems, elems1, options, {
+    direction: 'down',
+    hoverEnabled: false
+  });
+  });
+  </script>
+  </body>
+</html>
+
+
+Css
+
+body{
+  background: url(../imagen/imagen4.jpg);
+  background-attachment: scroll;
+background-repeat: no-repeat;
+background-position: center center;
+background-attachment: fixed;
+background-size: cover;
+width: 100%;
+height: 100%;
+  }
+
+}
+.Valoraciones{
+
+}
+.ba{
+  width: 47px;
+  height: 47px;
+  background-position: right;
+}
+.ba1{
+  width: 49px;
+  height: 49px;
+}
+
+#headerr{
+margin: auto;
+}
+.logor{
+
+  width: 90px;
+  height: 90px;
+}
+#centrar{
+margin-left: auto;
+}
+#barra{
+  background-color: rgba(155, 155, 155, 0.1);
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <title>Right Hand</title>
+  <link rel="shortcut icon" href="imagen/logoEncerradoIco.ico">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="flexslider.css" type="text/css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script async src='https://www.google.com/recaptcha/api.js?hl=es'></script>
+  <script src="https://code.jquery.com/jquery-2.1.3.min.js"></script>
+  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <script src="Js/jquery.flexslider.js"></script>
+</head>
+<link rel="stylesheet" href="css/RR.css" type="text/css" media="screen, projection">
+<body>
+  <div class="contenido">
+    <header>
+      <nav class="fijo">
+        <div class="nav-wrapper black headerr">
+          <div class="right">
+            <a href="#" data-target="mobile-demo" class="sidenav-trigger dropdown-trigger"><i class="material-icons notranslate">menu</i></a>
+          </div>
+          <a href="index.html"><input type="image" src="imagen/logoEncerrado3.png" alt="ShareUrCode" class="logor"/></a>
+          <ul class="right hide-on-med-and-down">
+            <li class="hov"><a href="download.html" class="white-text">Products</a></li>
+            <li class="hov"><a href="Support.html" class="white-text">Tutorials</a></li>
+            <li class="hov"><a id="mantenerlic" class="white-text"></a></li>
+            <li class="hov" id="salog"><a href="index.html" class="white-text">Logout</a></li>
+          </ul>
+        </div>
+        <ul class="dropdown-content black" id="mobile-demo">
+          <h><a href="download.html" class="white-text hov">Products</a></h>
+          <h><a href="Support.html" class="white-text hov">Tutorials</a></h>
+          <h><a id="mantenerlic2" class="white-text hov"></a></h>
+          <h id="salog2"><a href="index.html" class="white-text hov">Logout</a></h>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="fixed-action-btn reds">
+      <a class="btn-floating btn-large">
+        <i class="large material-icons notranslate noselc">add</i>
+      </a>
+      <ul>
+        <li><a href="https://www.facebook.com/ROCKO-102528218615214" target="_blank" class="btn-floating" id="tiktok"></a></li>
+        <li><a href="https://www.facebook.com/ROCKO-102528218615214" target="_blank" class="btn-floating" id="face"></a></li>
+        <li><a href="https://www.instagram.com/rockoinc13" target="_blank" class="btn-floating" id="insta"></a></li>
+        <li><a href="https://www.youtube.com/channel/UCQPeKuqnpvxw5JUEJcbT5DQ" target="_blank" class="btn-floating" id="youtu"></a></li>
+        <li><a href="https://api.whatsapp.com/send?phone=573224279208" target="_blank" class="btn-floating" id="whatsapp"></a></li>
+      </ul>
+    </div>
+
+    <div class="flexslider">
+      <ul class="slides">
+        <li>
+          <img src="imagen/img 9.jpg" alt="">
+          <section class="flex-caption">
+            <p><font face="impact">Login</font></p>
+          </section>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section"></div>
+
+    <div class="row">
+      <div class="col s10 m6 l4 offset-s1 offset-m3 offset-l4">
+        <form class="" action="index.html" method="post">
+          <center><h5 class="white-text">Name</h5></center>
+          <div class="col s12 m12 l12">
+            <input type="text" id="name" value="" class="white" style="text-align:center">
+          </div>
+          <div class="section"></div>
+            <center><h5 class="white-text">User</h5></center>
+          <div class="col s12 m12 l12">
+            <input type="email"id="usu" name="usuario" value="" class="white" style="text-align:center">
+          </div>
+          <div class="section"></div>
+          <center><h5 class="white-text">Password</h5></center>
+          <div class="input-group col s10 m10 l10">
+            <input type="password" id="pass" name="contraseña" value="" class="white form-control" style="text-align:center">
+          </div>
+          <div class="input-group-append col s2 m2 l2">
+            <button id="show_password" class="btn btn-primary" type="button" onclick="mostrarPassword()"> <span class="fa fa-eye-slash icon"></span> </button>
+          </div>
+
+          <span class="msg-error error"></span>
+          <center><div id="recaptcha" class="g-recaptcha" data-sitekey="6LcfXlwbAAAAAI4BOjWhNWUVWQRyXiPycHzpGkzr" data-callback="recap_call"></div></center>
+
+          <div class="col s6 m4 l4 offset-m4 offset-l4 offset-s3">
+            <button type="button" name="Log_in" id="bloginlic" class="white-text" >Log in</button>
+          </div>
+          <div class="col s12 m8 l6 offset-l3 offset-m2">
+            <center><p class="red-text" id="errorloglic"></p></center>
+          </div>
+        </form>
+
+        <div class="col s8 m8 l8 offset-m2 offset-l2 offset-s2">
+          <center><a href="restablecer.html"><p class="white-text">Forgot your password?</p></a></center>
+        </div>
+        <div class="col s8 m8 l8 offset-m2 offset-l2 offset-s2 center">
+          <a href="cc.html"><p class="white-text">Create Account</p></a>
+        </div>
+      </div>
+    </div>
+
+    <div id="cajacookies">
+      <center><p><b>This website uses third-party cookies to provide you with a better experience about it. If you want to continue browsing, accept their use.</b><br><br><button onclick="aceptarCookies()" class="pull-right"><i class="fa fa-times notranslate"></i> Accept and close this message</button>
+      </p></center>
+    </div>
+
+    <div class="section2"></div>
+
+    <footer>
+      <div class="contf">
+        <div class="row">
+          <div class="col s6 m6 offset-m3 l6 offset-l3 offset-s3 center">
+            <span><b><a href="terminos.html"><h7 class="white-text">Terms and conditions</h7></a></b></span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/7.21.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/7.21.1/firebase-analytics.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/7.21.1/firebase-database.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/7.21.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/7.21.1/firebase-storage.js"></script>
+  <script type="text/javascript" src="Js/fileName.json"></script>
+  <script src="Js/cambio.js" type="text/javascript"></script>
+  <script type="text/javascript" type="text/javascript">
+    document.addEventListener('DOMContentLoaded', function() {
+      M.AutoInit();
+      var elems = document.querySelectorAll('.fixed-action-btn');
+      var instances = M.FloatingActionButton.init(elems, {
+        direction: 'up',
+        hoverEnabled: false
+      });
+    });
+
+    function mostrarPassword(){
+  		var cambio = document.getElementById("pass");
+  		if(cambio.type == "password"){
+  			cambio.type = "text";
+  			$('.icon').removeClass('fa fa-eye-slash').addClass('fa fa-eye');
+  		}else{
+  			cambio.type = "password";
+  			$('.icon').removeClass('fa fa-eye').addClass('fa fa-eye-slash');
+  		}
+  	 }
+
+     function recap_call(){
+       var registBtn = document.querySelector("#bloginlic");
+       registBtn.removeAttribute('disabled');
+       registBtn.style.cursor = 'pointer';
+     }
+
+   $(document).ready(function () {
+	//CheckBox mostrar contraseña
+
+    compruebaAceptaCookies();
+	  $('#ShowPassword').click(function () {
+		  $('#pass').attr('type', $(this).is(':checked') ? 'text' : 'password');
+	  });
+  });
+
+  $( '#btn-validate' ).click(function(){
+      var $captcha = $( '#recaptcha' ),
+          response = grecaptcha.getResponse();
+        if (response.length === 0) {
+        $( '.msg-error').text( "reCAPTCHA is mandatory" );
+        if( !$captcha.hasClass( "error" ) ){
+          $captcha.addClass( "error" );
+        }
+      } else {
+        $( '.msg-error' ).text('');
+        $captcha.removeClass( "error" );
+        alert( 'reCAPTCHA marked' );
+
+      }
+    });
+
+  function compruebaAceptaCookies() {
+    if(localStorage.aceptaCookies == 'true'){
+      cajacookies.style.display = 'none';
+    }
+  }
+
+  /* aquí guardamos la variable de que se ha
+  aceptado el uso de cookies así no mostraremos
+  el mensaje de nuevo */
+  function aceptarCookies() {
+    localStorage.aceptaCookies = 'true';
+    cajacookies.style.display = 'none';
+  }
+  </script>
+</body>
+</html>
